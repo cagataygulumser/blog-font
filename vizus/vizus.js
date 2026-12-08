@@ -126,6 +126,10 @@
     '.cgh .cgh-stats .vz-rot>a.cgh-ls{position:absolute!important;left:0;top:0;right:0;bottom:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}' +
     '.cgh .cgh-stats .vz-rot>a.cgh-ls.vz-on{position:relative!important;opacity:1;visibility:visible;transform:none;transition:opacity .45s ease,transform .45s ease,visibility 0s}' +
 '.vz-rot .vz-d{position:absolute;left:18px;top:84px;z-index:4;display:flex;gap:5px;padding:5px 7px;border-radius:999px;background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,40,110,.18)}.vz-rot .vz-d button{width:16px;height:6px;padding:0;border:0;border-radius:3px;background:rgba(0,74,173,.25);cursor:pointer}.vz-rot .vz-d button.on{background:#004aad}' +
+    '.cgh .cgh-stats a.cgh-ls .vz-rx{background:linear-gradient(180deg,#fbfdff,#e8f0ff);cursor:pointer;padding:12px 14px 0 14px}' +
+    '.vz-rx-t{position:relative;z-index:2;display:grid;grid-template-columns:34px repeat(3,1fr);gap:3px 6px;font:800 13px/1.35 "Exo 2",Arial,sans-serif;color:#0a1f44;text-align:center}.cgh .vz-rx-t i{font-style:normal;color:#0a1f44!important;opacity:1!important;filter:none!important;background:none!important}.cgh .vz-rx-t i:nth-child(-n+4){font-size:10.5px;letter-spacing:.06em;color:#5b6b82!important}.cgh .vz-rx-t i:nth-child(4n+1){text-align:left;font-size:11px;color:#004aad!important}' +
+    '.vz-rx-hl{position:absolute;z-index:1;top:8px;bottom:8px;left:calc(14px + 40px);width:calc((100% - 28px - 52px)/3);border-radius:8px;background:rgba(255,212,0,.45);box-shadow:0 0 0 2px #ffd400;animation:vzrx 6s ease-in-out infinite}' +
+    '@keyframes vzrx{0%,28%{transform:translateX(0)}36%,61%{transform:translateX(calc(100% + 6px))}69%,94%{transform:translateX(calc(200% + 12px))}100%{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){.vz-rx-hl{animation:none}}' +
     '.vz-hs{background:linear-gradient(120deg,#002f6c,#004aad 60%,#2f86ff)!important;display:flex!important;align-items:center;gap:12px;padding:0 14px;overflow:hidden;position:relative}' +
     '.vz-hs .vz-ico{width:52px;height:52px;flex:0 0 52px;border-radius:13px}.vz-hs .vz-hs-t{color:#fff;font:800 15px/1.2 Arial,sans-serif}.vz-hs .vz-hs-t small{display:block;margin-top:3px;font-weight:600;font-size:12px;color:#cfe0ff}' +
     '.vz-hs .vz-hs-ph{position:absolute;right:14px;top:10px;display:flex;gap:6px;transform:rotate(-8deg)}.vz-hs .vz-hs-ph img{width:46px!important;height:auto!important;border-radius:7px;box-shadow:0 4px 12px rgba(0,0,0,.35)}' +
@@ -143,8 +147,9 @@
 
   /* ---------- menü ---------- */
   function nav() {
+    /* Masaüstünde üst sağdaki Vizus düğmesi temada; tema eskiyse menüye bağlantı ekle */
     var n = document.querySelector('.cgn-nav');
-    if (n && !n.querySelector('.vz-nav')) n.appendChild(el('<a class="vz-nav" href="' + PAGE + '">Vizus<span class="vz-new">YENİ</span></a>'));
+    if (n && !document.querySelector('.cgn-vz') && !n.querySelector('.vz-nav')) n.appendChild(el('<a class="vz-nav" href="' + PAGE + '">Vizus<span class="vz-new">YENİ</span></a>'));
     var m = document.querySelector('.cgn-m-cta');
     if (m && !m.querySelector('.vz-mnav')) m.insertBefore(el('<a class="vz-mnav" href="' + PAGE + '">Vizus uygulaması · YENİ</a>'), m.firstChild);
   }
@@ -166,9 +171,15 @@
       '<span class="cgh-ls-foot"><span class="cgh-ls-t"><b class="cgh-x">Vizus uygulaması</b><span>65 araç cebinizde, optisyen ve göz hekimleri için</span></span><span aria-hidden="true" class="cgh-ls-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a>');
     /* Mevcut kartları yeni kaba taşı: eski döngü kopuk kalır, kartların kendi animasyonları sürer */
     var n = document.createElement('div'); n.className = 'vz-rot';
+    var rx = el('<a class="cgh-ls" href="/p/gozluk-receteni-oku.html" aria-label="Reçeteni Oku: gözlük reçetendeki değerleri öğren"><span class="cgh-ls-scene vz-rx" aria-hidden="true">' +
+      '<span class="vz-rx-t"><i></i><i>SPH</i><i>CYL</i><i>AKS</i><i>SAĞ</i><i>−1,75</i><i>−0,50</i><i>180</i><i>SOL</i><i>−2,00</i><i>−0,75</i><i>175</i></span><span class="vz-rx-hl"></span></span>' +
+      '<span class="cgh-ls-foot"><span class="cgh-ls-t"><b class="cgh-x">Reçeteni Oku</b><span>Reçetendeki her değeri sade dille öğren</span></span><span aria-hidden="true" class="cgh-ls-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a>');
     cards.unshift(v); /* Vizus ilk sırada */
+    cards.push(rx);
     cards.forEach(function (a) { n.appendChild(a); });
-    var names = ['Vizus uygulaması', 'Gözlük Camı Simülatörü', 'Cam Gösterim Stüdyosu'].slice(0, cards.length);
+    /* Kartların stil ve script etiketleri de bu kutunun içinde: onları da taşı */
+    [].slice.call(r.children).forEach(function (c) { if (c.tagName === 'STYLE' || c.tagName === 'SCRIPT') n.appendChild(c); });
+    var names = cards.map(function (a) { var b = a.querySelector('.cgh-x'); return b ? b.textContent : 'Kart'; });
     var d = el('<span class="vz-d">' + names.map(function (x) { return '<button type="button" aria-label="' + x + '"></button>'; }).join('') + '</span>');
     n.appendChild(d);
     r.parentNode.replaceChild(n, r);
