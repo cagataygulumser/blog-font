@@ -1,0 +1,142 @@
+<style>
+.vzp{--b:#004aad;--b2:#2f86ff;--ink:#0a1f44;--mut:#4a5b78;max-width:1180px;margin:0 auto;color:#14233b;font:16px/1.6 Arial,Helvetica,sans-serif}
+.vzp *{box-sizing:border-box}
+.vzp img{max-width:100%;height:auto;margin:0!important;padding:0!important;border:0!important;box-shadow:none}
+.vzp a{color:var(--b);font-weight:700}
+.vzp-hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding:34px 34px 0;border-radius:24px;background:linear-gradient(120deg,#002f6c,#004aad 55%,#2f86ff);color:#fff}
+.vzp-hero:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:44px solid rgba(255,255,255,.06)}
+.vzp-k{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.vzp-k img{width:64px!important;height:64px!important;border-radius:15px!important;box-shadow:0 6px 18px rgba(0,0,0,.3)!important}
+.vzp-k span{font:800 13px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ffd400}
+.vzp .vzp-hero h2{margin:0 0 12px!important;font:800 36px/1.15 "Exo 2",Arial,sans-serif!important;color:#fff!important}
+.vzp-hero h2 em{font-style:normal;color:#ffd400}
+.vzp-hero p{margin:0 0 20px;color:#dce9ff;font-size:17px}
+.vzp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-bottom:34px}
+.vzp a.vzp-as{display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 18px 0 14px;border-radius:12px;background:#000;color:#fff!important;text-decoration:none;border:1px solid #a6a6a6;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.vzp a.vzp-as:hover{background:#1c1c1e}
+.vzp-as span{display:flex;flex-direction:column;line-height:1.05}.vzp-as small{font-size:11.5px;font-weight:500}.vzp-as strong{font-size:20px;font-weight:600}
+.vzp-cta .vzp-nt{font-size:13.5px;color:#cfe0ff;font-weight:400}
+.vzp-ph{position:relative;display:flex;justify-content:center;gap:14px;align-self:end;z-index:1}
+.vzp-ph img{width:44%!important;max-width:210px!important;border-radius:22px 22px 0 0!important;box-shadow:0 -6px 30px rgba(0,0,0,.35)!important}
+.vzp-ph img:first-child{transform:translateY(34px)}
+.vzp-st{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 32px}
+.vzp-st div{padding:16px;border-radius:16px;background:#f3f7ff;border:1px solid #dbe7ff}
+.vzp-st b{display:block;font:800 28px/1.1 "Exo 2",Arial,sans-serif;color:var(--b)}
+.vzp-st span{font-size:14px;color:var(--mut)}
+.vzp .vzp-h{margin:34px 0 6px!important;font:800 26px/1.25 "Exo 2",Arial,sans-serif!important;color:var(--ink)!important}
+.vzp-sub{margin:0 0 18px;color:var(--mut)}
+.vzp-gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.vzp-gal figure{flex:0 0 200px;margin:0;scroll-snap-align:start}
+.vzp-gal img{width:200px!important;border-radius:18px!important;box-shadow:0 8px 22px rgba(0,40,110,.18)!important}
+.vzp-gal figcaption{margin-top:8px;font-size:14px;font-weight:700;color:var(--ink)}
+.vzp-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vzp-card{padding:22px;border-radius:18px;border:1px solid #dbe4f0;background:#fff}
+.vzp-card h3{margin:0 0 4px!important;font:800 20px/1.3 Arial,sans-serif!important;color:var(--ink)!important}
+.vzp-card p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.vzp .vzp-card ul{margin:0!important;padding:0!important;list-style:none!important}
+.vzp .vzp-card li{position:relative;list-style:none!important;margin:0!important;padding:7px 0 7px 26px!important;border-top:1px solid #eef2f8;font-size:15px}
+.vzp-card li:first-child{border-top:0}
+.vzp-card li:before{content:"";position:absolute;left:4px;top:14px;width:10px;height:10px;border-radius:3px;background:var(--b2)}
+.vzp-card li i{font-style:normal;margin-left:6px;padding:1px 6px;border-radius:6px;background:#ffd400;color:#0a1f44;font:800 10.5px/1.5 Arial,sans-serif;vertical-align:1px}
+.vzp-tb{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #dbe4f0;border-radius:16px;overflow:hidden;font-size:15px}
+.vzp-tb th,.vzp-tb td{padding:12px 14px;text-align:left;border-top:1px solid #eef2f8}
+.vzp-tb thead th{border-top:0;background:#f3f7ff;color:var(--ink);font-size:14px}
+.vzp-tb td:not(:first-child),.vzp-tb th:not(:first-child){text-align:center;width:22%}
+.vzp .vzp-y{color:#0a8a4a!important;font-weight:800}.vzp .vzp-n{color:#9aa7ba!important}.vzp .vzp-l{color:#b07a00!important;font-weight:700;font-size:13.5px}
+.vzp-faq details{border:1px solid #dbe4f0;border-radius:14px;margin:0 0 10px;background:#fff}
+.vzp-faq summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--ink);list-style:none}
+.vzp-faq summary::-webkit-details-marker{display:none}
+.vzp-faq summary:after{content:"+";float:right;color:var(--b);font-weight:800}
+.vzp-faq details[open] summary:after{content:"–"}
+.vzp-faq p{margin:0;padding:0 16px 14px;color:var(--mut);font-size:15px}
+.vzp-end{margin:34px 0 8px;padding:26px;border-radius:20px;background:linear-gradient(120deg,#002f6c,#004aad 60%,#2f86ff);color:#fff;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.vzp-end img{width:64px!important;height:64px!important;border-radius:15px!important}
+.vzp-end div{flex:1 1 260px}.vzp-end b{display:block;font-size:20px;color:#fff!important}.vzp-end span{color:#dce9ff}
+@media(max-width:860px){.vzp-hero{grid-template-columns:1fr;padding:26px 20px 0}.vzp .vzp-hero h2{font-size:28px!important}.vzp-ph img{width:40%!important}.vzp-two{grid-template-columns:1fr}.vzp-st{grid-template-columns:1fr 1fr}}
+html[data-cg-theme=dark] .vzp{color:#e6edf7}html[data-cg-theme=dark] .vzp-card,html[data-cg-theme=dark] .vzp-faq details{background:#131f33;border-color:#2a3b58}html[data-cg-theme=dark] .vzp-st div,html[data-cg-theme=dark] .vzp-tb thead th{background:#16253d;border-color:#2a3b58}html[data-cg-theme=dark] .vzp .vzp-h,html[data-cg-theme=dark] .vzp-card h3,html[data-cg-theme=dark] .vzp-faq summary,html[data-cg-theme=dark] .vzp-gal figcaption,html[data-cg-theme=dark] .vzp-tb thead th{color:#fff!important}html[data-cg-theme=dark] .vzp-tb{border-color:#2a3b58}html[data-cg-theme=dark] .vzp-tb td{border-color:#22324d}
+</style>
+
+<div class="vzp">
+
+<section class="vzp-hero">
+<div>
+<div class="vzp-k"><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/ikon.webp" alt="Vizus uygulama simgesi" width="64" height="64"><span>Yeni · App Store'da</span></div>
+<h2>Bu sitedeki araçlar artık <em>cebinizde</em></h2>
+<p>Vizus, optisyenler ve göz hekimleri için hazırladığım uygulama. Cam Gösterim Stüdyosu, Gözlük Camı Simülatörü, kalibre görme eşeli, IOL simülatörü ve 65 araç tek uygulamada; internet olmadan da çalışır.</p>
+<div class="vzp-cta">
+<a class="vzp-as" href="https://apps.apple.com/tr/app/vizus-optisyen-ve-g%C3%B6z-hekimi/id6839302205?l=tr" target="_blank" rel="noopener" aria-label="Vizus'u App Store'dan indirin"><svg viewBox="0 0 384 512" width="22" height="26" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>App Store'dan</small><strong>İndirin</strong></span></a>
+<span class="vzp-nt">Ücretsiz indirilir · iPhone ve iPad<br>Android sürümü hazırlanıyor</span>
+</div>
+</div>
+<div class="vzp-ph"><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-1.webp" alt="Vizus ana ekranı: 65 araç tek uygulamada" width="210" height="457"><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-2.webp" alt="Vizus Cam Gösterim Stüdyosu ekranı" width="210" height="457"></div>
+</section>
+
+<div class="vzp-st">
+<div><b>65</b><span>araç tek uygulamada</span></div>
+<div><b>17</b><span>göz testi</span></div>
+<div><b>1.600</b><span>soruluk sınav merkezi</span></div>
+<div><b>Çevrimdışı</b><span>internetsiz çalışır</span></div>
+</div>
+
+<h2 class="vzp-h">Uygulamadan ekranlar</h2>
+<p class="vzp-sub">Kaydırarak bakabilirsiniz.</p>
+<div class="vzp-gal">
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-1.webp" alt="Vizus ana ekranı ve öne çıkan araçlar" width="200" height="435" loading="lazy"><figcaption>65 araç tek uygulamada</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-2.webp" alt="Cam Gösterim Stüdyosu ile camı müşteriye gösterme" width="200" height="435" loading="lazy"><figcaption>Cam Gösterim Stüdyosu</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-3.webp" alt="Gözlük Camı Simülatörü 3B görünüm" width="200" height="435" loading="lazy"><figcaption>Gözlük Camı Simülatörü (3B)</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-4.webp" alt="Kalibre görme eşeli ve uzaktan kumanda" width="200" height="435" loading="lazy"><figcaption>Görme eşeli ve kumanda</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-5.webp" alt="IOL simülatörü ile göz içi mercek seçenekleri" width="200" height="435" loading="lazy"><figcaption>IOL Simülatörü</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-6.webp" alt="Renk körlüğü testi ve 17 göz testi" width="200" height="435" loading="lazy"><figcaption>17 göz testi</figcaption></figure>
+<figure><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/iphone-7.webp" alt="Akademi ve Sınav Merkezi" width="200" height="435" loading="lazy"><figcaption>Akademi ve Sınav Merkezi</figcaption></figure>
+</div>
+
+<h2 class="vzp-h">Kimin için?</h2>
+<p class="vzp-sub">Uygulama açılışta mesleğinizi sorar ve araçları ona göre sıralar.</p>
+<div class="vzp-two">
+<div class="vzp-card"><h3>Optisyenler için</h3><p>Camı anlatmak yerine mağazada gösterin.</p><ul>
+<li>Cam Gösterim Stüdyosu<i>PRO</i></li>
+<li>Gözlük Camı Simülatörü (3B)<i>PRO</i></li>
+<li>Uzaktan kumandalı görme eşeli<i>PRO</i></li>
+<li>PD ve montaj yüksekliği ölçer, çerçeve tarayıcı</li>
+<li>Hesaplama araçları, formül kartları, SGK katkı payı</li>
+<li>Akademi, 1.600 soruluk sınav merkezi, mevzuat</li>
+</ul></div>
+<div class="vzp-card"><h3>Göz hekimleri için</h3><p>Muayenede ve hastaya anlatırken elinizin altında.</p><ul>
+<li>IOL Simülatörü<i>PRO</i></li>
+<li>Kornea ve Retina Çizimi<i>PRO</i></li>
+<li>Biyomikroskop Kamera<i>PRO</i></li>
+<li>Kalibre görme eşeli, yakın okuma kartı, kontrast kartı</li>
+<li>Worth 4 nokta, OKN tamburu, dokuz bakış pozisyonu</li>
+<li>ICD-10 göz kodları, oftalmoloji soru bankası</li>
+</ul></div>
+</div>
+
+<h2 class="vzp-h">Web sürümü ile uygulama arasındaki fark</h2>
+<p class="vzp-sub">Sitedeki araçların çoğu ücretsiz kalmaya devam ediyor. PRO işaretli araçlar web'de sınırlı sürümle çalışır; günde 3 kez, 10'ar dakika tam sürümü web'de de deneyebilirsiniz.</p>
+<table class="vzp-tb">
+<thead><tr><th>Özellik</th><th>Web sitesi</th><th>Vizus</th><th>Vizus PRO</th></tr></thead>
+<tbody>
+<tr><td>Göz testleri, hesaplama araçları, rehberler</td><td class="vzp-y">✓</td><td class="vzp-y">✓</td><td class="vzp-y">✓</td></tr>
+<tr><td>İnternet olmadan çalışma</td><td class="vzp-n">–</td><td class="vzp-y">✓</td><td class="vzp-y">✓</td></tr>
+<tr><td>Cam Gösterim Stüdyosu ve Gözlük Camı Simülatörü</td><td class="vzp-l">Sınırlı</td><td class="vzp-l">Günde 3 deneme</td><td class="vzp-y">✓</td></tr>
+<tr><td>IOL Simülatörü, Kornea ve Retina Çizimi, Biyomikroskop Kamera</td><td class="vzp-l">Sınırlı</td><td class="vzp-l">Günde 3 deneme</td><td class="vzp-y">✓</td></tr>
+<tr><td>Telefonla eşel kumandası</td><td class="vzp-n">–</td><td class="vzp-n">–</td><td class="vzp-y">✓</td></tr>
+<tr><td>İşletme logosu ve adıyla markalama</td><td class="vzp-n">–</td><td class="vzp-n">–</td><td class="vzp-y">✓</td></tr>
+<tr><td>Sonuç kaydetme ve yazdırma</td><td class="vzp-n">–</td><td class="vzp-n">–</td><td class="vzp-y">✓</td></tr>
+</tbody>
+</table>
+
+<h2 class="vzp-h">Sık sorulan sorular</h2>
+<div class="vzp-faq">
+<details><summary>Vizus ücretli mi?</summary><p>Uygulama ücretsiz indirilir ve araçların çoğu ücretsizdir. Mağazada gösterim ve klinik araçların tam sürümü Vizus PRO yıllık aboneliğiyle açılır. Güncel fiyatı App Store sayfasında görebilirsiniz.</p></details>
+<details><summary>Android'de var mı?</summary><p>Şu an iPhone ve iPad için yayında. Android sürümü hazırlanıyor; o zamana kadar sitedeki web araçlarını kullanabilirsiniz.</p></details>
+<details><summary>Sitedeki araçlar kapanacak mı?</summary><p>Hayır. Göz testleri, hesaplama araçları ve rehberler sitede ücretsiz kalıyor. Yalnızca uygulamada PRO olan birkaç aracın gelişmiş özellikleri web'de sınırlı çalışıyor.</p></details>
+<details><summary>Teşhis koyar mı?</summary><p>Hayır. Vizus bir gösterim, eğitim ve hesaplama aracıdır; muayenenin ve hekimin değerlendirmesinin yerine geçmez.</p></details>
+</div>
+
+<div class="vzp-end"><img src="https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/ikon.webp" alt="Vizus" width="64" height="64"><div><b>Vizus: Optisyen ve Göz Hekimi</b><span>Önce web'de deneyin, beğenirseniz mağazanızda ya da muayenehanenizde kullanın.</span></div>
+<a class="vzp-as" href="https://apps.apple.com/tr/app/vizus-optisyen-ve-g%C3%B6z-hekimi/id6839302205?l=tr" target="_blank" rel="noopener" aria-label="Vizus'u App Store'dan indirin"><svg viewBox="0 0 384 512" width="22" height="26" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>App Store'dan</small><strong>İndirin</strong></span></a></div>
+
+</div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Vizus: Optisyen ve Göz Hekimi","operatingSystem":"iOS, iPadOS","applicationCategory":"MedicalApplication","inLanguage":["tr","en"],"url":"https://apps.apple.com/tr/app/vizus-optisyen-ve-g%C3%B6z-hekimi/id6839302205?l=tr","image":"https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/ikon.webp","author":{"@type":"Person","name":"Çağatay Gülümser","url":"https://www.cagataygulumser.com/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"description":"Optisyenler ve göz hekimleri için 65 araç: Cam Gösterim Stüdyosu, Gözlük Camı Simülatörü, kalibre görme eşeli, IOL simülatörü, göz testleri ve sınav merkezi."}</script>

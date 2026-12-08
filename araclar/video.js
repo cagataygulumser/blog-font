@@ -1,3 +1,5 @@
+/* Vizus tanıtımı ve PRO araç kilidi: site genelinde yüklenir */
+(function(){if(window.__vizusL)return;window.__vizusL=1;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/gh/cagataygulumser/blog-font@main/vizus/vizus.js';s.async=true;document.head.appendChild(s);})();
 /* Araç sayfalarında video alanı · cagataygulumser.com
    Yeni video eklemek için V listesine bir satır ekleyin:
    'sayfa-adresi': ['YouTubeKimliği', 'Video başlığı', '/yazi-yolu.html', 1]
